@@ -59,6 +59,8 @@ https://blog.51cto.com/jianguo/4916198
 
 **各种样式的loading，本项目中使用SpinKitDoubleBounce**
 
+**【示例】**
+
   Row(
 
       mainAxisAlignment: MainAxisAlignment.center,
@@ -134,7 +136,7 @@ TextField(
   ),
 )
 
-### 四、背景动画simple_animations
+## 四、背景动画simple_animations
 
 官方文档：https://pub.dev/packages/simple_animations
 
@@ -146,9 +148,84 @@ https://felixblaschke.github.io/liquid-studio/#/
 
 到处后有时候展示不对，而且用最新的5.0.0，代码中部分类已找不到，暂用3.1.1，存在版本过低和展示不正确的bug。
 
-### 五、webview
+## 五、webview
 
-bb
+https://pub.dev/packages/webview_flutter
+
+### 1、示例
+
+ import 'dart:io';
+
+ import 'package:webview_flutter/webview_flutter.dart';
+
+ class WebViewExample extends StatefulWidget {
+
+   @override
+   WebViewExampleState createState() => WebViewExampleState();
+ }
+
+ class WebViewExampleState extends State<WebViewExample> {
+
+   @override
+   void initState() {
+
+     super.initState();
+
+     // Enable virtual display. 安卓启动虚拟展示
+
+     if (Platform.isAndroid) WebView.platform = AndroidWebView();
+   }
+
+   @override
+   Widget build(BuildContext context) {
+
+     return WebView(
+
+       initialUrl: 'https://flutter.dev',
+
+     );
+   }
+ }
+
+### 2、url拦截
+
+**navigationDelegate**
+
+**【示例】**
+
+         WebView(
+
+            initialUrl: "https://xx",
+
+            navigationDelegate: (NavigationRequest request) {
+
+              if (request.url.startsWith("xxxx")) {
+               
+                return NavigationDecision.prevent;
+
+              }
+
+              return NavigationDecision.navigate;
+            },
+            
+          )
+
+### 3、web页面加载完毕
+
+**onPageFinished**
+
+**【示例】**
+
+       WebView(
+
+            initialUrl: "https://xx",
+            
+            onPageFinished: (String str) {
+
+              //页面加载结束的操作，比如关闭laoding等
+
+            },
+          )
 
 
 
