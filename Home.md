@@ -250,21 +250,24 @@ https://pub.dev/packages/webview_flutter
 
 ![image](https://user-images.githubusercontent.com/2321886/202692709-1c260799-9295-4996-96dc-2514178febad.png)
 
-## 七、登录接口
+## 七、请求登录接口
 
+**见git_login_dio.dart**
+
+**【github api】**
 https://docs.github.com/cn/developers/apps/building-oauth-apps/authorizing-oauth-apps
 
-默认情况下，响应采用以下形式：
+_默认情况下，响应采用以下形式：_
 
-access_token=gho_16C7e42F292c6912E7710c838347Ae178B4a&scope=repo%2Cgist&token_type=bearer
-如果在 Accept 标头中提供格式，则还可以接收不同格式的响应。 例如 Accept: application/json 或 Accept: application/xml：
+_access_token=gho_16C7e42F292c6912E7710c838347Ae178B4a&scope=repo%2Cgist&token_type=bearer_
+_如果在 Accept 标头中提供格式，则还可以接收不同格式的响应。 例如 Accept: application/json 或 Accept: application/xml：_
 
-Accept: application/json
-{
-  "access_token":"gho_16C7e42F292c6912E7710c838347Ae178B4a",
-  "scope":"repo,gist",
-  "token_type":"bearer"
-}
+_Accept: application/json_
+_{_
+  _"access_token":"gho_16C7e42F292c6912E7710c838347Ae178B4a",_
+  _"scope":"repo,gist",_
+  _"token_type":"bearer"_
+_}_
 
 **注意：但设置后还是返回text格式，使用Uri获取参数的方式解析；**
 
