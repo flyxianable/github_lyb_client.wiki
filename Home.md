@@ -1,6 +1,6 @@
 Welcome to the gsy_github_lyb_demo wiki!
 
-## 一、项目介绍
+#【项目介绍】
 
 **对照https://github.com/CarGuo/gsy_github_app_flutter 编写github 的项目，主要包含以下功能：**
 
@@ -20,9 +20,9 @@ login_web_page.dart
 
 5、我的
 
-## 二、开发笔记
+# 【开发笔记】
 
-### 1、调试技巧
+## 一、调试技巧
 
 【新工程运行步骤】
 
@@ -36,8 +36,9 @@ https://flutter.cn/docs/development/tools/hot-reload
 
 直接在android studio命令行输入 r 就可以。
 
+## 二、页面loading
 
-### 2、EasyLoading用法
+### 1、EasyLoading用法
 
 **【介绍】**
 
@@ -51,7 +52,34 @@ https://flutter.cn/docs/development/tools/hot-reload
 
 **注：最新版本和使用方法均以pub官方库为准**
 
-### 3、Fluttertoast
+### 2、flutter_spinkit
+
+https://pub.dev/packages/flutter_spinkit
+https://blog.51cto.com/jianguo/4916198
+
+**各种样式的loading，本项目中使用SpinKitDoubleBounce**
+
+  Row(
+
+      mainAxisAlignment: MainAxisAlignment.center,
+
+      children: [
+
+        SpinKitDoubleBounce(color: Theme.of(context).primaryColor),
+
+        Text(
+
+          "loading",
+
+          style: TextStyle(color: Colors.black, fontSize: 16),
+
+        ),
+      ],
+    )
+
+
+
+## 二、Fluttertoast
 
 https://pub.dev/packages/fluttertoast
 
@@ -66,7 +94,7 @@ Fluttertoast.showToast(
     );
 
 
-### 4、TextField输入框
+## 三、TextField输入框
 
 **【使用方法】**
 
@@ -106,7 +134,7 @@ TextField(
   ),
 )
 
-### 5、背景动画simple_animations
+### 四、背景动画simple_animations
 
 官方文档：https://pub.dev/packages/simple_animations
 
@@ -118,7 +146,7 @@ https://felixblaschke.github.io/liquid-studio/#/
 
 到处后有时候展示不对，而且用最新的5.0.0，代码中部分类已找不到，暂用3.1.1，存在版本过低和展示不正确的bug。
 
-### 5、aa
+### 五、webview
 
 bb
 
