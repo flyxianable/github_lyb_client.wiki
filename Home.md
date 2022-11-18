@@ -227,5 +227,46 @@ https://pub.dev/packages/webview_flutter
             },
           )
 
+## 六、github auth注册
+
+见https://github.com/CarGuo/gsy_github_app_flutter第3步和第4步
+
+**【转】**
+
+### 3、重点 （申请client id和secret）
+
+你需要自己在lib/common/config/目录下 创建一个ignoreConfig.dart文件，然后输入你申请的Github client_id 和 client_secret。
+ class NetConfig {
+   static const CLIENT_ID = "xxxx";
+ 
+   static const CLIENT_SECRET = "xxxxxxxxxxx";
+ }
+
+  [注册 Github APP 传送门](https://github.com/settings/applications/new)，当然，前提是你现有一个github账号(～￣▽￣)～ 。
+
+### 4、callback URL
+
+如果使用安全登录（授权登录），那么在上述注册 Github App 的 Authorization callback URL 一栏必须填入 gsygithubapp://authed
+
+![image](https://user-images.githubusercontent.com/2321886/202692709-1c260799-9295-4996-96dc-2514178febad.png)
+
+## 七、登录接口
+
+https://docs.github.com/cn/developers/apps/building-oauth-apps/authorizing-oauth-apps
+
+默认情况下，响应采用以下形式：
+
+access_token=gho_16C7e42F292c6912E7710c838347Ae178B4a&scope=repo%2Cgist&token_type=bearer
+如果在 Accept 标头中提供格式，则还可以接收不同格式的响应。 例如 Accept: application/json 或 Accept: application/xml：
+
+Accept: application/json
+{
+  "access_token":"gho_16C7e42F292c6912E7710c838347Ae178B4a",
+  "scope":"repo,gist",
+  "token_type":"bearer"
+}
+
+**注意：但设置后还是返回text格式，使用Uri获取参数的方式解析；**
+
 
 
