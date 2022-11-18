@@ -51,7 +51,22 @@ https://flutter.cn/docs/development/tools/hot-reload
 
 **注：最新版本和使用方法均以pub官方库为准**
 
-### 3、TextField输入框
+### 3、Fluttertoast
+
+https://pub.dev/packages/fluttertoast
+
+Fluttertoast.showToast(
+        msg: "This is Center Short Toast",
+        toastLength: Toast.LENGTH_SHORT,
+        gravity: ToastGravity.CENTER,
+        timeInSecForIosWeb: 1,
+        backgroundColor: Colors.red,
+        textColor: Colors.white,
+        fontSize: 16.0
+    );
+
+
+### 4、TextField输入框
 
 **【使用方法】**
 
@@ -91,7 +106,7 @@ TextField(
   ),
 )
 
-### 4、背景动画simple_animations
+### 5、背景动画simple_animations
 
 官方文档：https://pub.dev/packages/simple_animations
 
@@ -102,6 +117,10 @@ TextField(
 https://felixblaschke.github.io/liquid-studio/#/
 
 到处后有时候展示不对，而且用最新的5.0.0，代码中部分类已找不到，暂用3.1.1，存在版本过低和展示不正确的bug。
+
+### 5、aa
+
+bb
 
 
 
