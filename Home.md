@@ -22,7 +22,21 @@ login_web_page.dart
 
 ## 二、开发笔记
 
-### 1、EasyLoading用法
+### 1、调试技巧
+
+【新工程运行步骤】
+
+flutter pub get
+flutter run
+
+【修改代码后热重载hot reload】
+
+https://flutter.cn/docs/development/tools/hot-reload
+
+直接在android studio命令行输入 r 就可以。
+
+
+### 2、EasyLoading用法
 
 **【介绍】**
 
@@ -36,7 +50,7 @@ login_web_page.dart
 
 **注：最新版本和使用方法均以pub官方库为准**
 
-### 2、TextField输入框
+### 3、TextField输入框
 
 **【使用方法】**
 
