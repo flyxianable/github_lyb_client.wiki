@@ -88,5 +88,19 @@ TextField(
 
             style: BorderStyle.solid)),
   ),
-),
+)
+
+4、背景动画simple_animations
+
+官方文档：https://pub.dev/packages/simple_animations
+
+三方文章：https://ducafecat.tech/2022/01/21/2022/create-an-animation-screen-in-flutter/
+
+**动画制作工具（有bug）**
+
+https://felixblaschke.github.io/liquid-studio/#/
+
+到处后有时候展示不对，而且用最新的5.0.0，代码中部分类已找不到，暂用3.0.0，存在版本过低和展示不正确的bug。
+
+
 
