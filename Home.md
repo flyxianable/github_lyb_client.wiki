@@ -35,3 +35,44 @@ login_web_page.dart
 见https://pub.dev/packages/flutter_easyloading
 
 **注：最新版本和使用方法均以pub官方库为准**
+
+### 2、TextField输入框
+
+**【使用方法】**
+
+https://book.flutterchina.club/chapter3/input_and_form.html#_3-5-1-textfield
+
+**【示例】**
+
+             TextField(
+                  autofocus: true,
+                  decoration: InputDecoration(
+                    labelText: "密码",
+                    hintText: "登录密码",
+                    prefixIcon: Icon(Icons.person),
+                  ),
+                  controller: pwdController,
+                  obscureText: true,
+                )
+
+**【Flutter 文字与边框(下划线)距离】**
+
+https://blog.csdn.net/qq_31841675/article/details/102783383
+
+TextField(
+  decoration: InputDecoration(
+
+    contentPadding: EdgeInsets.only(top: 2.0, bottom: 6.0),//设置文字内容与边框距离
+
+    enabledBorder: UnderlineInputBorder(
+
+        borderSide: BorderSide(
+
+            width: 1,
+
+            color: Color(0xffD5D5D5),
+
+            style: BorderStyle.solid)),
+  ),
+),
+
