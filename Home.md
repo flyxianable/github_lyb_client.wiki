@@ -4,8 +4,6 @@ Welcome to the gsy_github_lyb_demo wiki!
 
 参考：https://juejin.cn/post/6844903652340039693
 
-阿里巴巴矢量库https://www.iconfont.cn/
-
 **对照https://github.com/CarGuo/gsy_github_app_flutter 编写github 的项目，主要包含以下功能：**
 
 1、欢迎页
@@ -280,6 +278,40 @@ _{_
 _}_
 
 **注意：但设置后还是返回text格式，使用Uri获取参数的方式解析；**
+
+八、阿里素材库
+
+阿里巴巴矢量库https://www.iconfont.cn/
+
+https://www.cnblogs.com/zhouyong0330/p/14304394.html
+
+1、加购物车
+
+2、进入我的购物车，下载代码
+
+3、将解压后的文件导入工程
+
+4、引用
+
+fonts:
+     
+    - family: aliIconFont  //fontFamily的命名，随意
+
+      fonts:
+        - asset: static/font/iconfont.ttf //与下载的文件一致
+
+5、创建icon
+
+图标编码在iconfont.css里面找
+
+class GitStyle{
+
+  static const String FONT_FAMILY = 'aliIconFont';
+  
+  static const IconData MAIN_DYNIMIC =
+  const IconData(0xe672, fontFamily: FONT_FAMILY);
+
+}
 
 
 
