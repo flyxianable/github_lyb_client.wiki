@@ -252,11 +252,31 @@ https://pub.dev/packages/webview_flutter
 
 ![image](https://user-images.githubusercontent.com/2321886/202692709-1c260799-9295-4996-96dc-2514178febad.png)
 
-## 七、请求登录接口
+## 七、通过webview请求授权code
+
+### 1、url
+
+https://github.com/login/oauth/authorize?client_id=${NetConfig.CLIENT_ID}
+
+         &state=app&
+
+        scope=user,repo,gist,notifications,read:org,workflow&
+
+        redirect_uri=gsygithubapp://authed
+
+CLIENT_ID就是注册获取到的id
+
+### 2、拦截
+
+拦截以“gsygithubapp://authed”开头的url，并从中获取code
+
+
+## 八、通过授权code请求登录接口
 
 **见git_login_dio.dart**
 
 **【github api】**
+
 https://docs.github.com/cn/developers/apps/building-oauth-apps/authorizing-oauth-apps
 
 _默认情况下，响应采用以下形式：_
@@ -279,7 +299,7 @@ _}_
 
 **注意：但设置后还是返回text格式，使用Uri获取参数的方式解析；**
 
-八、阿里素材库
+## 八、阿里素材库
 
 阿里巴巴矢量库https://www.iconfont.cn/
 
@@ -291,7 +311,7 @@ https://www.cnblogs.com/zhouyong0330/p/14304394.html
 
 3、将解压后的文件导入工程
 
-4、引用
+4、在工程中引用
 
 fonts:
      
