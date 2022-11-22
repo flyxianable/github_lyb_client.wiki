@@ -337,10 +337,17 @@ class GitStyle{
 
 参考：https://juejin.cn/post/6844903812264640519
 
-十、listview的下拉刷新，上拉加载更多
+## 十、listview的下拉刷新，上拉加载更多
 
 参考：
 https://juejin.cn/post/6992513095956430862
 https://www.jianshu.com/p/c945aa1ac0cc
+
+### 【第一种方式】
+下拉刷新：RefreshIndicator
+上拉加载更多：ScrollController
+
+
+
 https://juejin.cn/post/6990276828329934861
 
