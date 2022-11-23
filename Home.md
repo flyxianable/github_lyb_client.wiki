@@ -470,6 +470,12 @@ DefaultTabController(
 
 ### 2、底部导航栏
 
+bottomNavigationBar实现
+
+参考：https://www.jianshu.com/p/68e9acbf6aee
+
+
+
 
 
 
