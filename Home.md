@@ -472,7 +472,9 @@ DefaultTabController(
 
 bottomNavigationBar实现
 
-参考：https://www.jianshu.com/p/68e9acbf6aee
+参考：官方：https://api.flutter.dev/flutter/material/BottomNavigationBar-class.html
+
+https://www.jianshu.com/p/68e9acbf6aee
 
 
 
