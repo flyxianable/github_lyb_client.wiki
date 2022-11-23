@@ -470,11 +470,63 @@ DefaultTabController(
 
 ### 2、底部导航栏
 
-bottomNavigationBar实现
+BottomNavigationBar + PageView组合实现
+
+BottomNavigationBar只有点击的效果，滑动需要使用PageView来联动
+
 
 参考：官方：https://api.flutter.dev/flutter/material/BottomNavigationBar-class.html
 
-https://www.jianshu.com/p/68e9acbf6aee
+https://developer.aliyun.com/article/863681
+
+代码见home_bottom_tab_page.dart
+
+     Scaffold(
+
+        body: PageView(
+
+          children: widgets,
+
+          controller: _pageController,
+
+          onPageChanged: (index){
+
+            setState(() {
+
+              selectIdx = index;
+
+            });
+          },
+
+        ),
+
+        bottomNavigationBar: BottomNavigationBar(
+
+          currentIndex: selectIdx,
+
+          items: [
+
+            _renderBarItem(GitStyle.MAIN_DYNIMIC, "home_dynamic"),
+
+            _renderBarItem(GitStyle.MAIN_TREND, "home_trend"),
+
+            _renderBarItem(GitStyle.MAIN_MY, "home_my"),
+
+          ],
+          onTap: (int index) {
+
+            _pageController.jumpToPage(index);
+
+            setState(() {
+
+              selectIdx = index;
+
+            });
+          },
+        
+        ),
+      );
+
 
 
 
