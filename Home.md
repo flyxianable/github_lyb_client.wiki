@@ -340,7 +340,6 @@ class GitStyle{
 ## 十、listview的下拉刷新，上拉加载更多
 
 
-
 ### 【第一种方式：RefreshIndicator+ScrollController】
 参考：
 https://juejin.cn/post/6992513095956430862
@@ -420,3 +419,58 @@ https://juejin.cn/post/6990276828329934861
             ),
           ),
         ),
+
+## 十一、tab导航栏
+
+### 1、顶部tab导航栏
+
+【参考】https://flutter.cn/docs/cookbook/design/tabs
+
+       https://blog.csdn.net/u014005316/article/details/104210516
+
+【示例代码】见home_page.dart
+
+DefaultTabController(
+
+      length: 3,
+
+      child: Scaffold(
+
+        appBar: AppBar(
+
+          title: Text("github home"),
+
+          bottom: TabBar(
+
+            tabs: [
+
+              _renderTab(GitStyle.MAIN_DYNIMIC, "home_dynamic"),
+
+              _renderTab(GitStyle.MAIN_TREND, "home_trend"),
+
+              _renderTab(GitStyle.MAIN_MY, "home_my"),
+            ],
+          ),
+        ),
+        body: TabBarView(
+
+          children: [
+
+            DynamicSmartRefreshPage("动态"),
+
+            DynamicRefreshIndicatorPage("趋势"),
+
+            DynamicRefreshIndicatorPage("我的"),
+
+          ],
+
+        ),
+      ),
+    )
+
+### 2、底部导航栏
+
+
+
+
+
