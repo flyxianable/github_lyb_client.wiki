@@ -339,15 +339,21 @@ class GitStyle{
 
 ## 十、listview的下拉刷新，上拉加载更多
 
+
+
+### 【第一种方式：RefreshIndicator+ScrollController】
 参考：
 https://juejin.cn/post/6992513095956430862
+
 https://www.jianshu.com/p/c945aa1ac0cc
 
-### 【第一种方式】
 下拉刷新：RefreshIndicator
+
 上拉加载更多：ScrollController
 
+### 【第二种方式：pull_to_refresh】
 
+https://pub.dev/packages/pull_to_refresh
 
 https://juejin.cn/post/6990276828329934861
 
