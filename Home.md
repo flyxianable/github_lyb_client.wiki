@@ -351,9 +351,72 @@ https://www.jianshu.com/p/c945aa1ac0cc
 
 上拉加载更多：ScrollController
 
+示例：见dynamic_refreshindicator_page.dart
+
+      RefreshIndicator(
+
+            onRefresh: () async {
+
+            },
+
+            child: ListView.builder(
+
+              controller: scrollController,
+            ),
+
+          )
+
+  void initState() {
+
+    super.initState();
+   
+    scrollController.addListener(scrollListener);
+
+  }
+
+  scrollListener() {
+
+    if (scrollController.position.pixels ==
+
+        scrollController.position.maxScrollExtent) {
+
+      print('滑动到了最底部');
+     
+    }
+  }
+
 ### 【第二种方式：pull_to_refresh】
 
 https://pub.dev/packages/pull_to_refresh
 
 https://juejin.cn/post/6990276828329934861
 
+**示例：见dynamic_smart_refresh_page.dart**
+
+     SmartRefresher(
+
+            enablePullDown: true,
+
+            enablePullUp: haveNextPage,
+
+            header: WaterDropHeader(),
+
+            footer: CustomFooter(
+
+            ),
+
+            controller: _refreshController,
+
+            onRefresh: () {
+              
+            },
+
+            onLoading: () {
+             
+            },
+
+            child: ListView.builder(
+
+            ),
+          ),
+        ),
